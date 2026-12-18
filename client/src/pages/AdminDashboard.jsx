@@ -170,7 +170,7 @@ const AdminDashboard = () => {
                           width={barW}
                           height={barH}
                           rx="4"
-                          fill={d.revenue > 0 ? '#f43f5e' : 'rgba(148,163,184,0.2)'}
+                          fill={d.revenue > 0 ? '#f97316' : 'rgba(148,163,184,0.2)'}
                         />
                         {idx % 2 === 0 && (
                           <text

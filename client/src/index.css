@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    background-color: #0b1f4d;
+    background-image:
+      radial-gradient(circle at 12% 14%, rgba(249, 115, 22, 0.58) 0%, rgba(249, 115, 22, 0.16) 36%, transparent 62%),
+      radial-gradient(circle at 86% 18%, rgba(250, 204, 21, 0.45) 0%, rgba(245, 158, 11, 0.12) 34%, transparent 60%),
+      radial-gradient(circle at 52% 92%, rgba(37, 99, 235, 0.65) 0%, rgba(29, 78, 216, 0.22) 45%, transparent 72%),
+      linear-gradient(135deg, #0c2359 0%, #16377a 42%, #3d2110 76%, #0b1c42 100%);
+    background-attachment: fixed;
+    background-size: cover;
+    color: #f8fafc;
+    @apply antialiased font-sans min-h-screen selection:bg-amber-400 selection:text-slate-950;
+  }
+}
+
+.cinema-bg {
+  background-color: transparent;
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: rgba(10, 22, 54, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(251, 191, 36, 0.22);
+  box-shadow: 0 12px 32px -12px rgba(5, 12, 32, 0.7);
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(11, 31, 77, 0.75);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(245, 158, 11, 0.55);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(245, 158, 11, 0.85);
+}
